@@ -1,0 +1,210 @@
+{
+  "subsets": {
+    "all": {
+      "bce-mass03-anchors": {
+        "drives": 359,
+        "recall_mean": 0.5662529939403331,
+        "recall_median": 0.5918367346938775,
+        "deviation_mean_m": 15.625913506697133
+      },
+      "paper": {
+        "drives": 359,
+        "recall_mean": 0.5408565354460114,
+        "recall_median": 0.5284227381905524,
+        "deviation_mean_m": 16.712892235508587
+      },
+      "overseec": {
+        "drives": 359,
+        "recall_mean": 0.29266075250306944,
+        "recall_median": 0.17509727626459143,
+        "deviation_mean_m": 28.583750114312437
+      },
+      "fused-overseec": {
+        "drives": 359,
+        "recall_mean": 0.4784576171956516,
+        "recall_median": 0.45918367346938777,
+        "deviation_mean_m": 22.089807870398182
+      }
+    },
+    "canopy": {
+      "bce-mass03-anchors": {
+        "drives": 266,
+        "recall_mean": 0.5332537370777969,
+        "recall_median": 0.5037841568407262,
+        "deviation_mean_m": 16.7473271109371
+      },
+      "paper": {
+        "drives": 266,
+        "recall_mean": 0.5167148917118,
+        "recall_median": 0.462678221973721,
+        "deviation_mean_m": 17.619196942540597
+      },
+      "overseec": {
+        "drives": 266,
+        "recall_mean": 0.2543059637795204,
+        "recall_median": 0.13304483633760655,
+        "deviation_mean_m": 30.89878488045756
+      },
+      "fused-overseec": {
+        "drives": 266,
+        "recall_mean": 0.43595236101436674,
+        "recall_median": 0.3757471496639156,
+        "deviation_mean_m": 23.841465782395936
+      }
+    },
+    "canopy_no_osm": {
+      "bce-mass03-anchors": {
+        "drives": 148,
+        "recall_mean": 0.08996970260930992,
+        "recall_median": 0.04672031749531474,
+        "deviation_mean_m": 29.932499600002153
+      },
+      "paper": {
+        "drives": 148,
+        "recall_mean": 0.07823849274522594,
+        "recall_median": 0.045414368258229254,
+        "deviation_mean_m": 31.303506163785322
+      },
+      "overseec": {
+        "drives": 148,
+        "recall_mean": 0.13174110700038064,
+        "recall_median": 0.057593901469109685,
+        "deviation_mean_m": 36.7726086538648
+      },
+      "fused-overseec": {
+        "drives": 148,
+        "recall_mean": 0.13684587287156794,
+        "recall_median": 0.05113152216012837,
+        "deviation_mean_m": 31.444346650007027
+      }
+    },
+    "shadow": {
+      "bce-mass03-anchors": {
+        "drives": 251,
+        "recall_mean": 0.4867188947261905,
+        "recall_median": 0.45408163265306123,
+        "deviation_mean_m": 19.561387957087597
+      },
+      "paper": {
+        "drives": 251,
+        "recall_mean": 0.4925880268444408,
+        "recall_median": 0.4491017964071856,
+        "deviation_mean_m": 20.065289484234974
+      },
+      "overseec": {
+        "drives": 251,
+        "recall_mean": 0.162701434349318,
+        "recall_median": 0.1103448275862069,
+        "deviation_mean_m": 34.41543501154729
+      },
+      "fused-overseec": {
+        "drives": 251,
+        "recall_mean": 0.35577353697132535,
+        "recall_median": 0.2222222222222222,
+        "deviation_mean_m": 27.33159726691335
+      }
+    },
+    "shadow_no_osm": {
+      "bce-mass03-anchors": {
+        "drives": 136,
+        "recall_mean": 0.08032131239581597,
+        "recall_median": 0.03317610062893082,
+        "deviation_mean_m": 35.660657760751356
+      },
+      "paper": {
+        "drives": 136,
+        "recall_mean": 0.08023328067375791,
+        "recall_median": 0.031898656898656896,
+        "deviation_mean_m": 36.71135677946554
+      },
+      "overseec": {
+        "drives": 136,
+        "recall_mean": 0.12384944965330458,
+        "recall_median": 0.05043349021550656,
+        "deviation_mean_m": 39.71522275986437
+      },
+      "fused-overseec": {
+        "drives": 136,
+        "recall_mean": 0.13669276535661337,
+        "recall_median": 0.05474525474525474,
+        "deviation_mean_m": 36.66929141101721
+      }
+    },
+    "open": {
+      "bce-mass03-anchors": {
+        "drives": 318,
+        "recall_mean": 0.6401153371429177,
+        "recall_median": 0.7462574850299402,
+        "deviation_mean_m": 14.342050213846889
+      },
+      "paper": {
+        "drives": 318,
+        "recall_mean": 0.6033295529384063,
+        "recall_median": 0.6936746000629872,
+        "deviation_mean_m": 15.68161291593089
+      },
+      "overseec": {
+        "drives": 318,
+        "recall_mean": 0.31555638187213114,
+        "recall_median": 0.1911976911976912,
+        "deviation_mean_m": 28.444185917509984
+      },
+      "fused-overseec": {
+        "drives": 318,
+        "recall_mean": 0.5263789706067425,
+        "recall_median": 0.5987332339791356,
+        "deviation_mean_m": 21.384349836143304
+      }
+    },
+    "open_no_osm": {
+      "bce-mass03-anchors": {
+        "drives": 167,
+        "recall_mean": 0.12327175961568591,
+        "recall_median": 0.046632124352331605,
+        "deviation_mean_m": 31.279223390086738
+      },
+      "paper": {
+        "drives": 167,
+        "recall_mean": 0.12301440965605034,
+        "recall_median": 0.043478260869565216,
+        "deviation_mean_m": 33.32436288219077
+      },
+      "overseec": {
+        "drives": 167,
+        "recall_mean": 0.14077928114784508,
+        "recall_median": 0.05128205128205128,
+        "deviation_mean_m": 39.487853427195255
+      },
+      "fused-overseec": {
+        "drives": 167,
+        "recall_mean": 0.1675992344158062,
+        "recall_median": 0.05357142857142857,
+        "deviation_mean_m": 33.21155581455167
+      }
+    }
+  },
+  "settings": {
+    "scenes": "runs/scenes/scenes",
+    "split": "test",
+    "out": "runs/results/canopy_shadow",
+    "laz_dir": "data/offroad-global-nav/data/pointcloud",
+    "canopy_m": 3.0,
+    "shadow_pct": 15.0,
+    "osm_buffer_m": 5.0,
+    "radius_m": 5.0,
+    "min_points": 20,
+    "epsilon": 0.01,
+    "workers": 20
+  },
+  "methods": {
+    "bce-mass03-anchors": "runs/costmaps/bce-mass03-anchors/",
+    "paper": "runs/costmaps/paper/",
+    "overseec": "runs/costmaps/overseec/"
+  },
+  "fusions": {
+    "fused-overseec": {
+      "bce-mass03-anchors": 0.5,
+      "overseec": 0.5
+    }
+  }
+}

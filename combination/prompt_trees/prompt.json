@@ -1,0 +1,6 @@
+{
+  "prompt": "I prefer roads and established trails, with grasslands and open areas as the next preferred terrain. Driving under trees is fine but slower than grass. Areas including quarries and water bodies are lethal.",
+  "llm": "Qwen2.5-Coder-14B-Instruct",
+  "temperature": 0.2,
+  "source": "overseec modules/llm/vllm_client.py overseec_query_llm, run offline with vllm.LLM"
+}

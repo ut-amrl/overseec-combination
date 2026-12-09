@@ -1,0 +1,17 @@
+{
+  "scene": "scene-0035",
+  "trajectory": 5,
+  "frechet_m": {
+    "Traversability (ours)": 14.805970404602057,
+    "Traversability (paper loss)": 14.42059786931996,
+    "OVerSeeC": 7.924798744693831,
+    "Fused (ours + OVerSeeC)": 8.30026561138182
+  },
+  "pixel_m": 1.0,
+  "crop_rows_cols": [
+    378,
+    785,
+    624,
+    1024
+  ]
+}

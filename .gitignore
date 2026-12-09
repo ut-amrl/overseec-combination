@@ -1,0 +1,18 @@
+# Upstream code lives in its own repos (see README)
+/overseec/
+/overseec2
+
+__pycache__/
+*.pyc
+*.log
+!results-final/**/*.log
+.ipynb_checkpoints/
+
+# Large data stays on the compute server
+*.npz
+*.npy
+*.laz
+*.las
+*.tif
+*.pth
+*.ckpt

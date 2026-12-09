@@ -1,0 +1,94 @@
+{
+  "summary": {
+    "bce-mass03-anchors": {
+      "n": 359,
+      "frechet_m": {
+        "mean": 35.69483565826144,
+        "std": 45.429790715828716
+      },
+      "length_ratio": {
+        "mean": 1.0397913924668605,
+        "std": 0.2090674120922003
+      },
+      "stability_m": {
+        "mean": 1.3030637678095363,
+        "std": 4.33510504334937
+      }
+    },
+    "overseec": {
+      "n": 359,
+      "frechet_m": {
+        "mean": 66.87007746294786,
+        "std": 66.13837018066637
+      },
+      "length_ratio": {
+        "mean": 1.0799250351732212,
+        "std": 0.32308822324998143
+      },
+      "stability_m": {
+        "mean": 2.993699352032909,
+        "std": 5.470981481109167
+      }
+    },
+    "paper": {
+      "n": 359,
+      "frechet_m": {
+        "mean": 37.50731679380027,
+        "std": 47.165204442728715
+      },
+      "length_ratio": {
+        "mean": 1.0578669892040222,
+        "std": 0.24176482206131666
+      },
+      "stability_m": {
+        "mean": 1.3552642570711155,
+        "std": 4.066438006936292
+      }
+    },
+    "fused-overseec": {
+      "n": 359,
+      "frechet_m": {
+        "mean": 47.6101189908489,
+        "std": 57.62401668810405
+      },
+      "length_ratio": {
+        "mean": 1.0255396706170852,
+        "std": 0.25952541787318306
+      },
+      "stability_m": {
+        "mean": 1.7839990051232584,
+        "std": 4.015982761761996
+      }
+    }
+  },
+  "paired_trajectories": 359,
+  "frechet_wins": {
+    "bce-mass03-anchors": 134,
+    "overseec": 30,
+    "paper": 107,
+    "fused-overseec": 88
+  },
+  "settings": {
+    "scenes": "/scratch/tarunrav/ovs2/runs/scenes/scenes",
+    "split": "test",
+    "out": "/scratch/tarunrav/ovs2/runs/results/20261201-0159/eval",
+    "max_per_scene": null,
+    "stability_trials": 3,
+    "jitter_m": 10.0,
+    "epsilon": 0.01,
+    "figures": 12,
+    "workers": 16,
+    "seed": 17
+  },
+  "methods": {
+    "bce-mass03-anchors": "/scratch/tarunrav/ovs2/runs/costmaps/bce-mass03-anchors/",
+    "overseec": "/scratch/tarunrav/ovs2/runs/costmaps/overseec/",
+    "paper": "/scratch/tarunrav/ovs2/runs/costmaps/paper/"
+  },
+  "fusions": {
+    "fused-overseec": {
+      "bce-mass03-anchors": 0.5,
+      "overseec": 0.5
+    }
+  }
+}
