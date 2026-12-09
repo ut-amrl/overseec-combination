@@ -50,6 +50,9 @@ Full tables: [`results-final/`](results-final/) (baselines in `RESULTS.md`, cano
 
 ## Dependencies
 
-- OVerSeeC: [link to the OVerSeeC repo]
-- Traversability model (training and `predict_scenes.py`): [link to the traversability repo]
+- OVerSeeC: [ut-amrl/overseec](https://github.com/ut-amrl/overseec), branch `devel` at commit
+  [`578e2b8`](https://github.com/ut-amrl/overseec/commit/578e2b8) (CLIPSeg + SAM), used for all results here.
+  A SAM 3 segmentation backend is in progress on
+  [`chi-ming/sam3-backend`](https://github.com/ut-amrl/overseec/tree/chi-ming/sam3-backend).
+- Traversability model (training and `predict_scenes.py`): [ut-amrl/overseec2](https://github.com/ut-amrl/overseec2)
 - Scenes, cost maps and LiDAR are not in git; they live on the lab compute server.
